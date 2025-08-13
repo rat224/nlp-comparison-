@@ -1,0 +1,5 @@
+flask
+gunicorn
+sentence-transformers==3.0.1
+# torch comes with sentence-transformers; pin if you want:
+# torch>=2.5.0
